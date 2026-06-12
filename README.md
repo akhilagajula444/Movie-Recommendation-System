@@ -407,7 +407,7 @@ No Metadata Available
 
 ```bash
 git clone <https://github.com/akhilagajula444/Movie-Recommendation-System.git>
-cd "Movie Recommendation System"
+cd "Movie-Recommendation-System"
 ```
 
 ---

@@ -1,17 +1,3 @@
-"""
-tests/test_recommenders.py
-===========================
-18 automated unit tests covering:
-  - Metric math correctness  (precision, recall, NDCG, MAP)
-  - Split protocol integrity (no future leakage, LLO rules)
-  - Every recommender works  (returns list, excludes seen)
-  - Cold-start fallback fires (unknown users get results)
-  - Evaluator end-to-end     (valid 0-1 metric scores)
-
-Run with:
-    python -m pytest tests/ -v
-"""
-
 import sys
 from pathlib import Path
 
